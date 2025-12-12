@@ -2,17 +2,12 @@
 
 ## Opção 1: Upload Manual para GitHub
 
-1. **Acesse GitHub.com** e faça login na sua conta
-2. **Crie um novo repositório**:
-   - Nome: `boss-shop`
-   - Descrição: `Boss Shopp - E-commerce Platform`
-   - Público ou Privado (sua escolha)
-   - ✅ Marque "Add a README file"
-
-3. **Faça upload dos arquivos**:
-   - Clique em "uploading an existing file"
-   - Arraste todos os arquivos desta pasta (exceto .git)
-   - Commit message: "Initial commit - Boss Shopp Platform"
+1. **Acesse https://github.com/gustavomariano146/BOSS-SHOP1**
+2. **Faça upload dos arquivos corrigidos**:
+   - Clique em "Upload files" ou "Add file"
+   - Arraste todos os arquivos desta pasta
+   - Commit message: "Fix Pillow dependency and add production settings"
+   - Clique em "Commit changes"
 
 ## Opção 2: Usar Git com Token
 
@@ -23,8 +18,8 @@
 
 2. **Configure o Git local**:
 ```bash
-git remote set-url origin https://SEU_TOKEN@github.com/gustavomariano146/boss-shop.git
-git push -u origin main
+git remote set-url origin https://SEU_TOKEN@github.com/gustavomariano146/BOSS-SHOP1.git
+git push -u origin master
 ```
 
 ## 🌐 Deploy no Render
@@ -34,8 +29,8 @@ Após o código estar no GitHub:
 1. **Acesse Render.com** e faça login
 2. **Conecte sua conta GitHub**
 3. **Crie um novo Web Service**:
-   - Repository: `boss-shop`
-   - Branch: `main`
+   - Repository: `BOSS-SHOP1`
+   - Branch: `master`
    - Build Command: `pip install -r requirements.txt && npm install`
    - Start Command: `python start.py`
 
