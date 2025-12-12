@@ -1,0 +1,11 @@
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+python-decouple==3.8
+Pillow>=9.0.0
+sqlparse==0.4.4
+setuptools>=65.0.0
+Flask==2.3.3
+psutil==5.9.5
+gunicorn==21.2.0
+whitenoise==6.6.0
